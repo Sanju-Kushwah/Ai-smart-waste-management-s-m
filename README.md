@@ -1,0 +1,1 @@
+# Ai-smart-waste-management-s-m
